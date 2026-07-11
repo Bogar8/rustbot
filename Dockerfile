@@ -1,5 +1,4 @@
-# Multi-stage build for smaller final image
-FROM node:18-alpine AS builder
+FROM node:22-bookworm-slim
 
 # Install build dependencies (Alpine uses apk instead of apt-get)
 RUN apk add --no-cache python3 make g++ graphicsmagick

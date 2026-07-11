@@ -124,6 +124,11 @@
         "name": "NVGM Scientist Suit",
         "description": "A hazmat suit made from radiation resistant rubber."
     },
+    "94971664": {
+        "shortname": "component.box.stone.large",
+        "name": "Stone Storage Box",
+        "description": "Keep your stone in this storage box. Stores up to 48 items."
+    },
     "95950017": {
         "shortname": "metalpipe",
         "name": "Metal Pipe",
@@ -158,6 +163,11 @@
         "shortname": "metal.facemask.icemask",
         "name": "Ice Metal Facemask",
         "description": "A protective facemask which provides the user with excellent head protection from all forms of attacks."
+    },
+    "112268546": {
+        "shortname": "workbench.upgrade.reinforced",
+        "name": "Reinforced Workbench Upgrade",
+        "description": "Increases the workbench's max HP by 150% and grants explosive damage resistance."
     },
     "120820987": {
         "shortname": "pie.chicken",
@@ -694,6 +704,11 @@
         "name": "Semi Automatic Body",
         "description": "The firing mechanism of a semi automatic weapon."
     },
+    "574701440": {
+        "shortname": "component.box.scrap.large",
+        "name": "Scrap Storage Box",
+        "description": "Keep your scrap in this storage box. Stores up to 48 items."
+    },
     "576509618": {
         "shortname": "fun.boomboxportable",
         "name": "Portable Boom Box",
@@ -743,6 +758,11 @@
         "shortname": "legacy.shelter.wood",
         "name": "Legacy Wood Shelter",
         "description": "The classic s*** shack. A great starter base for any fresh spawn. You can only have one shelter deployed at anytime."
+    },
+    "607785075": {
+        "shortname": "floor.ladder.hatch.toptier",
+        "name": "Armored Ladder Hatch",
+        "description": "An armored hatch that opens and changes into a ladder."
     },
     "609049394": {
         "shortname": "battery.small",
@@ -804,6 +824,11 @@
         "name": "Krieg Storage Crates",
         "description": "Military-grade crates designed for efficient storage and durability. A staple of any well-supplied outpost."
     },
+    "655356057": {
+        "shortname": "base.horizontal.barrel",
+        "name": "Base horizontal storage barrel",
+        "description": "Base horizontal storage barrel"
+    },
     "656371026": {
         "shortname": "carburetor3",
         "name": "High Quality Carburetor",
@@ -853,6 +878,11 @@
         "shortname": "shotgun.m4",
         "name": "M4 Shotgun",
         "description": "A semi automatic military issue shotgun"
+    },
+    "679690962": {
+        "shortname": "component.box.tools.large",
+        "name": "Tools Storage Box",
+        "description": "Keep your tools in this storage box. Stores up to 48 items."
     },
     "680234026": {
         "shortname": "fish.yellowperch",
@@ -978,6 +1008,11 @@
         "shortname": "shotgun.pump",
         "name": "Pump Shotgun",
         "description": "A Shotgun. Fires 8 rounds."
+    },
+    "798382300": {
+        "shortname": "workbench.upgrade.accelerated",
+        "name": "Accelerated Workbench Upgrade",
+        "description": "Crafting speed increases by 25% for each item already completed in the same batch."
     },
     "803222026": {
         "shortname": "box.repair.bench",
@@ -1197,7 +1232,12 @@
     "962186730": {
         "shortname": "tincan.alarm",
         "name": "Tin Can Alarm",
-        "description": "A primitive perimeter alarm made from hanging tin cans. Clatters loudly when disturbed, alerting you to any trespassers. Simple but effective."
+        "description": "A primitive perimeter alarm made from hanging tin cans. Clatters loudly when disturbed, alerting you to any trespassers. Can be rigged with grenades or other throwables."
+    },
+    "963150711": {
+        "shortname": "ammo.mortar.basic",
+        "name": "Mortar Shell",
+        "description": "A high explosive mortar shell that deals minor structural damage on impact."
     },
     "963400638": {
         "shortname": "speechbubbleballoon2025",
@@ -1254,6 +1294,11 @@
         "name": "Raw Fish",
         "description": "Raw Fish."
     },
+    "992944937": {
+        "shortname": "component.box.ore.large",
+        "name": "Ore Storage Box",
+        "description": "Keep your ore in this storage box. Stores up to 48 items."
+    },
     "996293980": {
         "shortname": "skull.human",
         "name": "Human Skull",
@@ -1284,6 +1329,11 @@
         "name": "Duo Submarine",
         "description": "A small two-person submarine."
     },
+    "1023919015": {
+        "shortname": "component.box.food.large",
+        "name": "Food Storage Box",
+        "description": "Keep your food in this storage box. Stores up to 48 items."
+    },
     "1028889957": {
         "shortname": "lightupmirror.medium",
         "name": "Light-Up Mirror Medium",
@@ -1293,6 +1343,11 @@
         "shortname": "bluedogtags",
         "name": "Blue Dog Tags",
         "description": "Blue Dog Tags"
+    },
+    "1044081720": {
+        "shortname": "component.box.wood.large",
+        "name": "Wood Storage Box",
+        "description": "Keep your wood in this storage box. Stores up to 48 items."
     },
     "1046904719": {
         "shortname": "diverhatchet",
@@ -1534,6 +1589,11 @@
         "name": "Two Sided Hanging Sign",
         "description": "A double sided hanging sign, to attach to buildings."
     },
+    "1215602244": {
+        "shortname": "workbench.upgrade.efficiency",
+        "name": "Efficiency Workbench Upgrade",
+        "description": "10% chance to produce a free bonus item when crafting in batches. Ineffective when crafting explosive and raid related items."
+    },
     "1221063409": {
         "shortname": "door.double.hinged.toptier",
         "name": "Armored Double Door",
@@ -1589,6 +1649,11 @@
         "name": "#50cal",
         "description": "#50cal.desc"
     },
+    "1254295946": {
+        "shortname": "component.box.armor.large",
+        "name": "Armor Storage Box",
+        "description": "Keep your armor in this storage box. Stores up to 48 items."
+    },
     "1258768145": {
         "shortname": "sunglasses02black",
         "name": "Sunglasses",
@@ -1634,10 +1699,15 @@
         "name": "Weapon Rack Double Light",
         "description": "A weapon rack light."
     },
+    "1285226495": {
+        "shortname": "bunny.suit",
+        "name": "Bunny Costume",
+        "description": "An inflatable bunny costume. Acting as a replacement for wooden pants, you can equip this item to look as silly as possible."
+    },
     "1293102274": {
         "shortname": "electric.xorswitch",
         "name": "XOR Switch",
-        "description": "An exclusive-or logic gate that allows electrical passthrough if ONLY ONE input receives power, passthrough amount is whichever single input is active. If BOTH inputs recieve power, passthrough will be zero."
+        "description": "An exclusive-or logic gate that allows electrical passthrough if ONLY ONE input receives power, passthrough amount is whichever single input is active. If BOTH inputs receive power, passthrough will be zero."
     },
     "1295301598": {
         "shortname": "latexballoon2025",
@@ -1904,15 +1974,30 @@
         "name": "Cooking Workbench",
         "description": "Used to cook advanced recipes for food, fuel, ammunition and explosives."
     },
+    "1459828804": {
+        "shortname": "mortar.deployable",
+        "name": "Mortar",
+        "description": "The Mortar fires in an arcing trajectory and favors volume over precision. Pairs well with binoculars."
+    },
     "1463862472": {
         "shortname": "wantedposter.wantedposter4",
         "name": "Wanted Poster 4",
         "description": "A poster that can display a given player's face as wanted."
     },
+    "1465782238": {
+        "shortname": "component.box.metal.large",
+        "name": "Metal Storage Box",
+        "description": "Keep your metal things in this storage box. Stores up to 48 items."
+    },
     "1467878256": {
         "shortname": "pie.pork",
         "name": "Pork Pie",
         "description": "Tempting pork pie, provides a boost to hunger, health and hydration. Improves healing rate from other sources for a short time."
+    },
+    "1470387662": {
+        "shortname": "workbench.upgrade.range",
+        "name": "Range Workbench Upgrade",
+        "description": "Doubles the workbench crafting radius, letting you craft from twice as far away."
     },
     "1478091698": {
         "shortname": "weapon.mod.muzzlebrake",
@@ -2364,6 +2449,11 @@
         "name": "Disco Floor",
         "description": "A vibrant flashing floor that pulses in time to music."
     },
+    "1736620421": {
+        "shortname": "component.box.clothing.large",
+        "name": "Clothing Storage Box",
+        "description": "Keep your clothing in this storage box. Stores up to 48 items."
+    },
     "1744298439": {
         "shortname": "firework.boomer.blue",
         "name": "Blue Boomer",
@@ -2589,6 +2679,11 @@
         "name": "Medium Quality Pistons",
         "description": "Medium quality pistons for a combustion engine. Pistons convert expanding combustion gases into the motion that turns a crankshaft."
     },
+    "1884461210": {
+        "shortname": "component.box.charcoal.large",
+        "name": "Charcoal Storage Box",
+        "description": "Keep your charcoal in this storage box. Stores up to 48 items."
+    },
     "1885488976": {
         "shortname": "spookyspeaker",
         "name": "Spooky Speaker",
@@ -2799,6 +2894,11 @@
         "name": "Triangle Ladder Hatch",
         "description": "A hatch that opens and changes into a ladder."
     },
+    "2045583965": {
+        "shortname": "base.vertical.barrel",
+        "name": "Base vertical storage barrel",
+        "description": "Base vertical storage barrel"
+    },
     "2047789913": {
         "shortname": "clothing.mod.armorinsert_lead",
         "name": "Lead Armor Insert",
@@ -2944,86 +3044,6 @@
         "name": "Advanced Blueprint Fragment",
         "description": "Precision schematics with complex information, multiple fragments are necessary for crafting a Tier 3 Workbench."
     },
-    "-1973785141": {
-        "shortname": "fogmachine",
-        "name": "Fogger-3000",
-        "description": "A Fog machine which runs on low grade fuel. Can be set to fill an area with a dense fog or triggered by motion."
-    },
-    "-1417478274": {
-        "shortname": "motorbike",
-        "name": "Motorbike",
-        "description": "A motorbike."
-    },
-    "-561148628": {
-        "shortname": "tugboat",
-        "name": "Tugboat",
-        "description": ""
-    },
-    "-1056824343": {
-        "shortname": "skidoo",
-        "name": "Diver propulsion vehicle",
-        "description": "A personal underwater propulsion device"
-    },
-    "-1323101799": {
-        "shortname": "horse.saddle.double",
-        "name": "Double Horse Saddle",
-        "description": "A horse saddle with two seats. Having this item allows you to claim a horse in a stable by holding E and selecting the \"Claim\" option"
-    },
-    "-1997543660": {
-        "shortname": "horse.saddle",
-        "name": "Horse Saddle",
-        "description": "Having this item allows you to claim a horse in a stable by holding E and selecting the \"Claim\" option"
-    },
-    "-1211268013": {
-        "shortname": "horse.shoes.basic",
-        "name": "Basic Horse Shoes",
-        "description": "Equipping these horse shoes will grant your horse additional movement speed"
-    },
-    "-1334255764": {
-        "shortname": "minicopter",
-        "name": "Minicopter",
-        "description": "Minicopter"
-    },
-    "-1449152644": {
-        "shortname": "mlrs",
-        "name": "MLRS",
-        "description": "M270 Multiple Launch Rocket System"
-    },
-    "-1843426638": {
-        "shortname": "ammo.rocket.mlrs",
-        "name": "MLRS Rocket",
-        "description": "A rocket intended for use in an MLRS (Multiple Launch Rocket System)."
-    },
-    "-866121090": {
-        "shortname": "2module car",
-        "name": "2 Module Car",
-        "description": "A motorbike."
-    },
-    "-831725027": {
-        "shortname": "3module car",
-        "name": "3 Module Car",
-        "description": "3 Module Car"
-    },
-    "-935322684": {
-        "shortname": "4module car",
-        "name": "4 Module Car",
-        "description": "4 Module Car"
-    },
-    "-880494890": {
-        "shortname": "abyss.barrel.horizontal",
-        "name": "Abyss Horizontal Storage Tank",
-        "description": "Horizontal Abyss container taken from the depths of the ocean"
-    },
-    "-919882824": {
-        "shortname": "abyss.barrel.vertical",
-        "name": "Abyss Vertical Storage Tank",
-        "description": "Vertical Abyss container taken from the depths of the ocean"
-    },
-    "-1896395719": {
-        "shortname": "advancedblueprintfragment",
-        "name": "Advanced Blueprint Fragment",
-        "description": "Precision schematics with complex information, multiple fragments are necessary for crafting a Tier 3 Workbench."
-    },
     "-1498613415": {
         "shortname": "advancedcoolingtea",
         "name": "Advanced Cooling Tea",
@@ -3043,6 +3063,11 @@
         "shortname": "advanceharvestingtea",
         "name": "Advanced Harvesting Tea",
         "description": "An advanced harvesting tea, provides hydration and temporarily boosts the amount of resources you receive from harvesting corpses a moderate amount."
+    },
+    "-486432631": {
+        "shortname": "ammo.mortar.fragment",
+        "name": "Fragmentation Mortar Shell",
+        "description": "A fragmentation mortar shell, dealing lethal damage in a large area on impact."
     },
     "-2097376851": {
         "shortname": "ammo.nailgun.nails",
@@ -3224,6 +3249,16 @@
         "name": "Sandbag Barricade",
         "description": "A protective barricade made out of Sand Bags."
     },
+    "-1024954624": {
+        "shortname": "base.half.shelves",
+        "name": "Base half shelves",
+        "description": "Base half shelves"
+    },
+    "-1695149731": {
+        "shortname": "base.single.shelves",
+        "name": "Base single shelves",
+        "description": "Base single shelves"
+    },
     "-143481979": {
         "shortname": "basicblueprintfragment",
         "name": "Basic Blueprint Fragment",
@@ -3394,526 +3429,6 @@
         "name": "Ice Throne",
         "description": "An Ice Throne. Fit for the one true arctic warlord."
     },
-    "-1364246987": {
-        "shortname": "snowmobile",
-        "name": "Snowmobile",
-        "description": "A custom snowmobile, made of various bits and pieces."
-    },
-    "-187031121": {
-        "shortname": "submarinesolo",
-        "name": "Solo Submarine",
-        "description": "A small one-person submarine."
-    },
-    "-2027988285": {
-        "shortname": "locomotive",
-        "name": "Locomotive",
-        "description": "A powerful locomotive."
-    },
-    "-810326667": {
-        "shortname": "workcart",
-        "name": "Work Cart",
-        "description": "A service train designed to run on an underground rail system."
-    },
-    "-1023065463": {
-        "shortname": "arrow.hv",
-        "name": "High Velocity Arrow",
-        "description": "Lighter, faster arrow that deals less damage."
-    },
-    "-2018158920": {
-        "shortname": "chickencoop",
-        "name": "Chicken Coop",
-        "description": "An enclosure to keep some chickens around. Chickens with plenty of food, water and sunlight produce more eggs."
-    },
-    "-1916473915": {
-        "shortname": "chineselantern",
-        "name": "Chinese Lantern",
-        "description": "A decorative Paper lantern"
-    },
-    "-770304148": {
-        "shortname": "chineselanternwhite",
-        "name": "Chinese Lantern White",
-        "description": "A decorative White Paper lantern"
-    },
-    "-965336208": {
-        "shortname": "chocolate",
-        "name": "Chocolate Bar",
-        "description": "Chocolate Bar found as loot. Eating it provides a small boost to health, hunger, and thirst."
-    },
-    "-778875547": {
-        "shortname": "clone.corn",
-        "name": "Corn Clone",
-        "description": "A Clipping of a Corn Plant."
-    },
-    "-1305326964": {
-        "shortname": "clone.green.berry",
-        "name": "Green Berry Clone",
-        "description": "A clipping of a Green Berry Plant."
-    },
-    "-886280491": {
-        "shortname": "clone.hemp",
-        "name": "Hemp Clone",
-        "description": "A clipping of a hemp plant."
-    },
-    "-798662404": {
-        "shortname": "clone.orchid",
-        "name": "Orchid Clone",
-        "description": "A clipping of an orchid plant."
-    },
-    "-19360132": {
-        "shortname": "clone.rose",
-        "name": "Rose Clone",
-        "description": "A clipping of a rose plant."
-    },
-    "-858312878": {
-        "shortname": "cloth",
-        "name": "Cloth",
-        "description": "Cloth from an animal or a Hemp Bush. Used in many clothing items, weapons, and more."
-    },
-    "-606898372": {
-        "shortname": "clothing.mannequin",
-        "name": "#clothingmannequin",
-        "description": "#clothing.mannequin.desc"
-    },
-    "-903796529": {
-        "shortname": "clothing.mod.armorinsert_asbestos",
-        "name": "Asbestos Armor Insert",
-        "description": "Asbestos insert providing extra protection from heat for crafted clothes and armor."
-    },
-    "-593892112": {
-        "shortname": "clothing.mod.armorinsert_wood",
-        "name": "Wooden Armor Insert",
-        "description": "Wood insert for crafted clothes and armor, provides some extra protection from bullets and melee."
-    },
-    "-582467439": {
-        "shortname": "cocoknight.armor.helmet",
-        "name": "Coconut Armor Helmet",
-        "description": "A shoddy helmet made from coconut, provides some basic protection from melee and ranged attacks."
-    },
-    "-803263829": {
-        "shortname": "coffeecan.helmet",
-        "name": "Coffee Can Helmet",
-        "description": "A Coffee Can Helmet. It provides a level of regional protection from inflicted damage."
-    },
-    "-1247485104": {
-        "shortname": "command.block",
-        "name": "Command Block",
-        "description": "A block that runs commands"
-    },
-    "-1488398114": {
-        "shortname": "composter",
-        "name": "Composter",
-        "description": "Produces fertilizer from compostable items."
-    },
-    "-1588628467": {
-        "shortname": "computerstation",
-        "name": "Computer Station",
-        "description": "A Computer station for remote control access"
-    },
-    "-1360171080": {
-        "shortname": "concretepickaxe",
-        "name": "Concrete Pickaxe",
-        "description": "A salvaged piece of concrete and rebar with a sharp edge. Can be used to harvest Stone, Metal ore and Sulfur ore."
-    },
-    "-1260229965": {
-        "shortname": "coolingtea",
-        "name": "Basic Cooling Tea",
-        "description": "A basic cooling tea that temporarily decreases your max and core temperature."
-    },
-    "-1081599445": {
-        "shortname": "crocodilemeat",
-        "name": "Raw Crocodile Meat",
-        "description": "Raw Crocodile Meat. Eating it will damage your health, try cooking it first."
-    },
-    "-1796837031": {
-        "shortname": "crocodilemeat.spoiled",
-        "name": "Spoiled Crocodile Meat",
-        "description": "Spoiled Crocodile Meat. Consuming will damage your health."
-    },
-    "-321733511": {
-        "shortname": "crude.oil",
-        "name": "Crude Oil",
-        "description": "Raw Oil out of the ground, must be refined in a refinery to be used."
-    },
-    "-97956382": {
-        "shortname": "cupboard.tool",
-        "name": "Tool Cupboard",
-        "description": "Placing and authorising with the cupboard will make it so only you can build in a 50 meter radius of it. If you want your friends to build, they'll need to auth too. You should protect this."
-    },
-    "-963819285": {
-        "shortname": "dart.incapacitate",
-        "name": "Incapacitate Dart",
-        "description": "A dart that slows your target and blocks their vision briefly."
-    },
-    "-594596146": {
-        "shortname": "dart.radiation",
-        "name": "Radiation Dart",
-        "description": "A dart that applies stackable radiation."
-    },
-    "-274709858": {
-        "shortname": "dart.wood",
-        "name": "Wood Dart",
-        "description": "A basic damage dart."
-    },
-    "-2097376851": {
-        "shortname": "ammo.nailgun.nails",
-        "name": "Nailgun Nails",
-        "description": "Standard nailgun ammunition"
-    },
-    "-1691396643": {
-        "shortname": "ammo.pistol.hv",
-        "name": "HV Pistol Ammo",
-        "description": "This ammunition travels faster, resulting in less drop and slightly higher damage when fired over long distances."
-    },
-    "-1211166256": {
-        "shortname": "ammo.rifle",
-        "name": "5.56 Rifle Ammo",
-        "description": "Ammunition for a Rifle. Loses velocity when fired over long distances resulting in slightly decreased damage."
-    },
-    "-1321651331": {
-        "shortname": "ammo.rifle.explosive",
-        "name": "Explosive 5.56 Rifle Ammo",
-        "description": "This ammo explodes on contact dealing a small amount of fragmentation damage to nearby objects."
-    },
-    "-742865266": {
-        "shortname": "ammo.rocket.basic",
-        "name": "Rocket",
-        "description": "Ammunition for a Rocket Launcher. A short to medium range self-propelled, unguided rocket which deals large splash damage on impact."
-    },
-    "-2022172587": {
-        "shortname": "diving.tank",
-        "name": "Diving Tank",
-        "description": "An oxygen tank that enables breathing under water for a period of time. Can be refilled at a workbench or repair bench."
-    },
-    "-17123659": {
-        "shortname": "ammo.rocket.smoke",
-        "name": "Smoke Rocket WIP!!!!",
-        "description": "Emits thick, visibility blocking smoke upon impact."
-    },
-    "-451310088": {
-        "shortname": "documents",
-        "name": "Documents",
-        "description": "A stack of technical looking documents."
-    },
-    "-1151332840": {
-        "shortname": "door.double.hinged.bardoors",
-        "name": "Wooden Frontier Bar Doors",
-        "description": "A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.\n\nThe Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'."
-    },
-    "-1336109173": {
-        "shortname": "door.double.hinged.wood",
-        "name": "Wood Double Door",
-        "description": "A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.\n\nThe Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'."
-    },
-    "-2067472972": {
-        "shortname": "door.hinged.metal",
-        "name": "Sheet Metal Door",
-        "description": "Medium strength door, vulnerable to explosives."
-    },
-    "-401905610": {
-        "shortname": "gates.external.high.adobe",
-        "name": "High External Adobe Gate",
-        "description": "A high stone gate, allowing access in and out of your compound."
-    },
-    "-1442339204": {
-        "shortname": "gates.external.high.legacy",
-        "name": "High External Legacy Gate",
-        "description": "A legacy themed wooden gate to keep the untamed wilderness away from your property, it's seen better days. Replaces the High External Wooden Wall."
-    },
-    "-691113464": {
-        "shortname": "gates.external.high.stone",
-        "name": "High External Stone Gate",
-        "description": "A high stone gate, allowing access in and out of your compound."
-    },
-    "-335089230": {
-        "shortname": "gates.external.high.wood",
-        "name": "High External Wooden Gate",
-        "description": "A high wooden gate, allowing access in and out of your compound."
-    },
-    "-316250604": {
-        "shortname": "ladder.wooden.wall",
-        "name": "Wooden Ladder",
-        "description": "A ladder will help you climb walls in any base."
-    },
-    "-1993883724": {
-        "shortname": "wall.external.high.legacy",
-        "name": "High External Legacy Wall",
-        "description": "A legacy themed wooden wall to keep the untamed wilderness away from your property, made with questionable carpentry. Replaces the High External Wooden Wall."
-    },
-    "-967648160": {
-        "shortname": "wall.external.high.stone",
-        "name": "High External Stone Wall",
-        "description": "A high stone wall used to keep people off your property."
-    },
-    "-956706906": {
-        "shortname": "wall.frame.cell.gate",
-        "name": "Prison Cell Gate",
-        "description": "A prison cell gate to lock things behind bars"
-    },
-    "-1429456799": {
-        "shortname": "wall.frame.cell",
-        "name": "Prison Cell Wall",
-        "description": "A prison cell wall."
-    },
-    "-1117626326": {
-        "shortname": "wall.frame.fence",
-        "name": "Chainlink Fence",
-        "description": "A Chainlink Fence."
-    },
-    "-148794216": {
-        "shortname": "wall.frame.garagedoor",
-        "name": "Garage Door",
-        "description": "A garage door that rolls up and down."
-    },
-    "-796583652": {
-        "shortname": "wall.frame.shopfront",
-        "name": "Shop Front",
-        "description": "A shop front to do commerce."
-    },
-    "-148229307": {
-        "shortname": "wall.frame.shopfront.metal",
-        "name": "Metal Shop Front",
-        "description": "A bulletproof shop front for secure trades."
-    },
-    "-819720157": {
-        "shortname": "wall.window.bars.metal",
-        "name": "Metal Window Bars",
-        "description": "Metal window bars made to fit a normal sized window."
-    },
-    "-1183726687": {
-        "shortname": "wall.window.bars.wood",
-        "name": "Wooden Window Bars",
-        "description": "Window bars made out of wood. They'll stop people climbing through your window, but probably not for very long."
-    },
-    "-1199897169": {
-        "shortname": "shutter.metal.embrasure.a",
-        "name": "Metal horizontal embrasure",
-        "description": "Static shutter that forms a metal horizontal embrasure over your window frame."
-    },
-    "-1199897172": {
-        "shortname": "shutter.metal.embrasure.b",
-        "name": "Metal Vertical embrasure",
-        "description": "Static shutter that forms a metal vertical embrasure over your window frame."
-    },
-    "-1614955425": {
-        "shortname": "wall.window.glass.reinforced",
-        "name": "Strengthened Glass Window",
-        "description": "Strengthened Glass Window"
-    },
-    "-1023374709": {
-        "shortname": "shutter.wood.a",
-        "name": "Wood Shutters",
-        "description": "Wood shutters that you can open and close."
-    },
-    "-463122489": {
-        "shortname": "watchtower.wood",
-        "name": "Watch Tower",
-        "description": "A high wooden watchtower with a ladder"
-    },
-    "-874650016": {
-        "shortname": "kriegbackpack",
-        "name": "Krieg Large Backpack",
-        "description": "Carry your essentials in a rugged military pack, built for endurance and practicality."
-    },
-    "-582467439": {
-        "shortname": "cocoknight.armor.helmet",
-        "name": "Coconut Armor Helmet",
-        "description": "A shoddy helmet made from coconut, provides some basic protection from melee and ranged attacks."
-    },
-    "-113413047": {
-        "shortname": "diving.mask",
-        "name": "Diving Mask",
-        "description": "A diving mask that provides clear vision under water at the cost of reduced peripheral vision."
-    },
-    "-2022172587": {
-        "shortname": "diving.tank",
-        "name": "Diving Tank",
-        "description": "An oxygen tank that enables breathing under water for a period of time. Can be refilled at a workbench or repair bench."
-    },
-    "-1101924344": {
-        "shortname": "diving.wetsuit",
-        "name": "Wetsuit",
-        "description": "A Wetsuit providing protection from frigid waters."
-    },
-    "-1000573653": {
-        "shortname": "boots.frog",
-        "name": "Frog Boots",
-        "description": "Thank you for playing the game through its early access run. Enjoy these boots made from radiation resistant frog rubber."
-    },
-    "-1215166612": {
-        "shortname": "barrelcostume",
-        "name": "A Barrel Costume",
-        "description": "A stupid barrel costume, so you can hide like a pro..p"
-    },
-    "-1950721390": {
-        "shortname": "barricade.concrete",
-        "name": "Concrete Barricade",
-        "description": "A barricade made out of Stones."
-    },
-    "-424687710": {
-        "shortname": "barricade.medieval",
-        "name": "Medieval Barricade",
-        "description": "A medieval barricade. Designed to block paths and provide defensive cover as well as being an effective tool to fortify your base."
-    },
-    "-559599960": {
-        "shortname": "barricade.sandbags",
-        "name": "Sandbag Barricade",
-        "description": "A protective barricade made out of Sand Bags."
-    },
-    "-143481979": {
-        "shortname": "basicblueprintfragment",
-        "name": "Basic Blueprint Fragment",
-        "description": "Damaged diagrams containing partial information to constuct a Tier 2 Workbench for advanced crafting. Several fragments are needed.\n\n20 Basic Fragments can be pieced together to make an Advanced Fragment."
-    },
-    "-1274093662": {
-        "shortname": "bathtub.planter",
-        "name": "Bath Tub Planter",
-        "description": "A small planter with enough room to plant 3 seeds."
-    },
-    "-479314201": {
-        "shortname": "batteringram.head.repair",
-        "name": "Battering Ram Head",
-        "description": null
-    },
-    "-187304968": {
-        "shortname": "batteringram",
-        "name": "Battering Ram",
-        "description": "A reinforced siege weapon built for smashing through wooden and stone constructions with brute force. Must be repaired with high quality metal to keep functioning."
-    },
-    "-321431890": {
-        "shortname": "beachchair",
-        "name": "Beach Chair",
-        "description": "The Beach Chair is the best way to relax, whether it's by the pool or on the beach."
-    },
-    "-1621539785": {
-        "shortname": "beachparasol",
-        "name": "Beach Parasol",
-        "description": "A large umbrella that will shield you from the sun."
-    },
-    "-8312704": {
-        "shortname": "beachtowel",
-        "name": "Beach Towel",
-        "description": "A colourful beach towel. Placing this will give you a location to respawn."
-    },
-    "-576866254": {
-        "shortname": "beanbagseatfabric",
-        "name": "Fabric Beanbag Seat",
-        "description": "A cozy fabric beanbag seat to sink in to."
-    },
-    "-1220928936": {
-        "shortname": "beanbagseatleather",
-        "name": "Leather Beanbag Seat",
-        "description": "A cozy leather beanbag seat to sink in to."
-    },
-    "-989755543": {
-        "shortname": "bearmeat.burned",
-        "name": "Burnt Bear Meat",
-        "description": "Bear Meat that has been overcooked."
-    },
-    "-1520560807": {
-        "shortname": "bearmeat",
-        "name": "Raw Bear Meat",
-        "description": "Raw Bear Meat. Eating it will damage your health, try cooking it first."
-    },
-    "-1273339005": {
-        "shortname": "bed",
-        "name": "Bed",
-        "description": "A Bed. Placing this will give you a place to respawn and can be used much more frequently than a sleeping bag. Note: Must be placed inside a building."
-    },
-    "-1318837358": {
-        "shortname": "bigcatmeat.cooked",
-        "name": "Cooked Big Cat Meat",
-        "description": "Delicious Big Cat Meat, Eating it will restore some health, hunger, and thirst."
-    },
-    "-2095813057": {
-        "shortname": "bigcatmeat",
-        "name": "Raw Big Cat Meat",
-        "description": "Raw Big Cat Meat. Eating it will damage your health, try cooking it first."
-    },
-    "-851288382": {
-        "shortname": "blowpipe",
-        "name": "Blow Pipe",
-        "description": "A blown weapon that fires darts with different effects."
-    },
-    "-586342290": {
-        "shortname": "blueberries",
-        "name": "Blueberries",
-        "description": "Blueberries picked from berry bushes. Eating it provides a small boost to health, hunger, and thirst."
-    },
-    "-996920608": {
-        "shortname": "blueprintbase",
-        "name": "Blueprint",
-        "description": "Blueprint"
-    },
-    "-880412831": {
-        "shortname": "blunderbuss",
-        "name": "Blunderbuss",
-        "description": "A Shotgun with two barrels allowing two shots to be fired in quick succession before needing to reload."
-    },
-    "-1478094705": {
-        "shortname": "boogieboard",
-        "name": "Boogie Board",
-        "description": "Use the boogie board to catch some sick waves."
-    },
-    "-1113501606": {
-        "shortname": "boombox",
-        "name": "Boom Box",
-        "description": "A large speaker to play recorded cassette tapes which can also stream audio from the internet. Open the settings to change audio options."
-    },
-    "-1000573653": {
-        "shortname": "boots.frog",
-        "name": "Frog Boots",
-        "description": "Thank you for playing the game through its early access run. Enjoy these boots made from radiation resistant frog rubber."
-    },
-    "-180129657": {
-        "shortname": "box.wooden",
-        "name": "Wood Storage Box",
-        "description": "Keep your things in this wooden storage box. Stores up to 18 items."
-    },
-    "-761829530": {
-        "shortname": "burlap.shoes",
-        "name": "Burlap Shoes",
-        "description": "Shoes made out of burlap."
-    },
-    "-700591459": {
-        "shortname": "can.beans",
-        "name": "Can of Beans",
-        "description": "Beans found as loot. Eating it provides a small boost to health, hunger, and thirst."
-    },
-    "-1557377697": {
-        "shortname": "can.tuna.empty",
-        "name": "Empty Tuna Can",
-        "description": "An empty Can of Tuna. Can be smelted into Metal Fragments."
-    },
-    "-1941646328": {
-        "shortname": "can.tuna",
-        "name": "Can of Tuna",
-        "description": "Chunked tuna found as loot. Eating it provides a small boost to health, hunger, and thirst."
-    },
-    "-912398867": {
-        "shortname": "cassette.medium",
-        "name": "Cassette - Medium",
-        "description": "A tape that you can record audio on to using a Cassette Recorder. Stores up to 20s of audio."
-    },
-    "-1827561369": {
-        "shortname": "catapult.ammo.explosive",
-        "name": "Propane Explosive Bomb",
-        "description": "An explosive propane-filled keg, devastating to structures. Can be placed or used as a projectile in a catapult."
-    },
-    "-484006286": {
-        "shortname": "catapult.ammo.incendiary",
-        "name": "Firebomb",
-        "description": "A crude firebomb made of fuel-filled jugs wrapped in a net. Can be placed or used as a projectile in a catapult."
-    },
-    "-463012608": {
-        "shortname": "chair.ejector.seat",
-        "name": "Salvaged Ejector Seat",
-        "description": "A chair made from an ejector seat. A decorative item which provides comfort while seated. Stays put."
-    },
-    "-1944704288": {
-        "shortname": "chair.icethrone",
-        "name": "Ice Throne",
-        "description": "An Ice Throne. Fit for the one true arctic warlord."
-    },
     "-1938052175": {
         "shortname": "charcoal",
         "name": "Charcoal",
@@ -4028,6 +3543,36 @@
         "shortname": "command.block",
         "name": "Command Block",
         "description": "A block that runs commands"
+    },
+    "-1593678393": {
+        "shortname": "component.box.ammo.large",
+        "name": "Ammo Storage Box",
+        "description": "Keep your ammunition in this storage box. Stores up to 48 items."
+    },
+    "-413663149": {
+        "shortname": "component.box.comps.large",
+        "name": "Comps Storage Box",
+        "description": "Keep your components in this storage box. Stores up to 48 items."
+    },
+    "-1998423571": {
+        "shortname": "component.box.explosives.large",
+        "name": "Explosives Storage Box",
+        "description": "Keep your explosives in this storage box. Stores up to 48 items."
+    },
+    "-544295594": {
+        "shortname": "component.box.guns.large",
+        "name": "Guns Storage Box",
+        "description": "Keep your guns in this storage box. Stores up to 48 items."
+    },
+    "-800824218": {
+        "shortname": "component.box.meds.large",
+        "name": "Meds Storage Box",
+        "description": "Keep your medical things in this storage box. Stores up to 48 items."
+    },
+    "-10594280": {
+        "shortname": "component.box.sulfur.large",
+        "name": "Sulfur Storage Box",
+        "description": "Keep your sulfur in this storage box. Stores up to 48 items."
     },
     "-1488398114": {
         "shortname": "composter",
@@ -4459,6 +4004,11 @@
         "name": "Flashlight",
         "description": "A powerful flashlight which illuminates your surroundings and can be used as a weapon."
     },
+    "-478923685": {
+        "shortname": "floor.triangle.ladder.hatch.toptier",
+        "name": "Armored Triangle Ladder Hatch",
+        "description": "A triangular armored hatch that opens and changes into a ladder."
+    },
     "-265292885": {
         "shortname": "fluid.combiner",
         "name": "Fluid Combiner",
@@ -4574,6 +4124,11 @@
         "name": "High External Wooden Gate",
         "description": "A high wooden gate, allowing access in and out of your compound."
     },
+    "-379403794": {
+        "shortname": "generator.water",
+        "name": "Water Wheel",
+        "description": "Converts kinetic energy harvested from flowing water into electricity."
+    },
     "-1819763926": {
         "shortname": "generator.wind.scrap",
         "name": "Wind Turbine",
@@ -4649,65 +4204,60 @@
         "name": "Granola Bar",
         "description": "Granola Bar found as loot. Eating it provides a small boost to health, hunger."
     },
-    "-1913996738": {
-        "shortname": "fishtrophy",
-        "name": "Fish Trophy",
-        "description": "A wall mountable item to show off your greatest catches. Fish not included."
+    "-455286320": {
+        "shortname": "grayidtag",
+        "name": "Gray ID Tag",
+        "description": "Gray ID Tag"
     },
-    "-1215753368": {
-        "shortname": "flamethrower",
-        "name": "Flame Thrower",
-        "description": "A Flamethrower. Uses low grade fuel as ammunition."
+    "-936921910": {
+        "shortname": "grenade.flashbang",
+        "name": "Flashbang",
+        "description": "A bright explosive device which blinds and disorients anyone near it upon detonation"
     },
-    "-196667575": {
-        "shortname": "flashlight.held",
-        "name": "Flashlight",
-        "description": "A powerful flashlight which illuminates your surroundings and can be used as a weapon."
+    "-568419968": {
+        "shortname": "grub",
+        "name": "Grub",
+        "description": "A pale, fleshy insect that can be used for bait. Could also be eaten in desperate situations."
     },
-    "-265292885": {
-        "shortname": "fluid.combiner",
-        "name": "Fluid Combiner",
-        "description": "Combines three separate fluid connections into one connection."
+    "-265876753": {
+        "shortname": "gunpowder",
+        "name": "Gun Powder",
+        "description": "Made from Sulfur and Charcoal, a key ingredient of anything that goes bang!"
     },
-    "-1166712463": {
-        "shortname": "fluid.splitter",
-        "name": "Fluid Splitter",
-        "description": "Splits a fluid connection into three separate connections."
+    "-246672609": {
+        "shortname": "gunrack.horizontal",
+        "name": "Horizontal Weapon Rack",
+        "description": "Artfully display your arsenal with a handcrafted wall-mounted weapon rack."
     },
-    "-1973785141": {
-        "shortname": "fogmachine",
-        "name": "Fogger-3000",
-        "description": "A Fog machine which runs on low grade fuel. Can be set to fill an area with a dense fog or triggered by motion."
+    "-849373693": {
+        "shortname": "gunrack.single.2.horizontal",
+        "name": "Frontier Horseshoe Single Item Rack",
+        "description": "Artfully display your weapon with a handcrafted wall-mounted single weapon rack."
     },
-    "-1647389398": {
-        "shortname": "frankensteinmask",
-        "name": "Frankenstein Mask",
-        "description": "Frankenstein halloween costume mask which provides decent protection."
+    "-52398594": {
+        "shortname": "gunrack.single.3.horizontal",
+        "name": "Frontier Horns Single Item Rack",
+        "description": "Artfully display your weapon with a handcrafted wall-mounted single weapon rack."
     },
-    "-134959124": {
-        "shortname": "frankensteins.monster.01.head",
-        "name": "Light Frankenstein Head",
-        "description": "Slightly faster, slightly weaker.\n\nCombined at a Frankenstein Table to create your very own monster."
+    "-96256997": {
+        "shortname": "gunrack_wide.horizontal",
+        "name": "Wide Weapon Rack",
+        "description": "Artfully display your arsenal with a handcrafted wall-mounted weapon rack."
     },
-    "-1624770297": {
-        "shortname": "frankensteins.monster.01.torso",
-        "name": "Light Frankenstein Torso",
-        "description": "Slightly faster, slightly weaker.\n\nCombined at a Frankenstein Table to create your very own monster."
+    "-1989600732": {
+        "shortname": "hab.armor",
+        "name": "Hot Air Balloon Armor",
+        "description": "Armor for the Hot Air Balloon"
     },
-    "-1732475823": {
-        "shortname": "frankensteins.monster.02.head",
-        "name": "Medium Frankenstein Head",
-        "description": "A balanced head.\n\nCombined at a Frankenstein Table to create your very own monster."
+    "-1923843855": {
+        "shortname": "half.bamboo.shelves",
+        "name": "Half Height Bamboo Shelves",
+        "description": "Half height salvaged bamboo shelves for stacking"
     },
-    "-297099594": {
-        "shortname": "frankensteins.monster.03.head",
-        "name": "Heavy Frankenstein Head",
-        "description": "Slightly slower, slightly stronger.\n\nCombined at a Frankenstein Table to create your very own monster."
-    },
-    "-1509851560": {
-        "shortname": "deermeat.cooked",
-        "name": "Cooked Deer Meat",
-        "description": "Cooked Deer Meat. Eating it will restore some health, hunger, and thirst."
+    "-888153050": {
+        "shortname": "halloween.candy",
+        "name": "Halloween Candy",
+        "description": "Some loose halloween candy Collect 10 to upgrade to a Small Loot Bag!"
     },
     "-1785231475": {
         "shortname": "halloween.surgeonsuit",
@@ -4759,10 +4309,10 @@
         "name": "Snake mask",
         "description": "A Beautifully crafted Snake mask to celebrate the 2025 Lunar New Year"
     },
-    "-507248640": {
-        "shortname": "hat.wellipets",
-        "name": "Wellipets Hat",
-        "description": "A hat made of wellipets boots"
+    "-92315244": {
+        "shortname": "revolver.hc",
+        "name": "High Caliber Revolver",
+        "description": "High Caliber Revolver"
     },
     "-1478212975": {
         "shortname": "hat.wolf",
@@ -4873,721 +4423,6 @@
         "shortname": "horse.armor.lny26",
         "name": "Lunar New Year Horse Armor",
         "description": "A full body Lunar New Year themed armor for a horse. Provides strong protection for you and your steed, at the cost of greatly reduced movement speed."
-    },
-    "-1323101799": {
-        "shortname": "horse.saddle.double",
-        "name": "Double Horse Saddle",
-        "description": "A horse saddle with two seats. Having this item allows you to claim a horse in a stable by holding E and selecting the \"Claim\" option"
-    },
-    "-1997543660": {
-        "shortname": "horse.saddle",
-        "name": "Horse Saddle",
-        "description": "Having this item allows you to claim a horse in a stable by holding E and selecting the \"Claim\" option"
-    },
-    "-1211268013": {
-        "shortname": "horse.shoes.basic",
-        "name": "Basic Horse Shoes",
-        "description": "Equipping these horse shoes will grant your horse additional movement speed"
-    },
-    "-1579932985": {
-        "shortname": "horsedung",
-        "name": "Horse Dung",
-        "description": "Fresh and fertile."
-    },
-    "-1162759543": {
-        "shortname": "horsemeat.cooked",
-        "name": "Cooked Horse Meat",
-        "description": "Cooked Horse Meat. Eating it will restore some health, hunger, and thirst."
-    },
-    "-1130350864": {
-        "shortname": "horsemeat.raw",
-        "name": "Raw Horse Meat",
-        "description": "Raw Horse Meat. Eating it will damage your health, try cooking it first."
-    },
-    "-724146494": {
-        "shortname": "horsemeat.spoiled",
-        "name": "Spoiled Horse Meat",
-        "description": "Spoiled Horse Meat. Consuming will damage your health."
-    },
-    "-682687162": {
-        "shortname": "humanmeat.burned",
-        "name": "Burnt Human Meat",
-        "description": "Burned Meat from a human being. Consuming will damage your health."
-    },
-    "-1709878924": {
-        "shortname": "humanmeat.raw",
-        "name": "Raw Human Meat",
-        "description": "Raw human meat. Consuming will damage your health."
-    },
-    "-869598982": {
-        "shortname": "huntingtrophysmall",
-        "name": "Small Hunting Trophy",
-        "description": "A trophy stand to mount the head of killed animals or enemies."
-    },
-    "-1780802565": {
-        "shortname": "icepick.salvaged",
-        "name": "Salvaged Icepick",
-        "description": "A high-yield resource gathering Icepick."
-    },
-    "-1160621614": {
-        "shortname": "industrial.wall.light.red",
-        "name": "Red Industrial Wall Light",
-        "description": "A small red light source."
-    },
-    "-697981032": {
-        "shortname": "innertube",
-        "name": "Inner Tube",
-        "description": "An inflated tube for aquatic activities."
-    },
-    "-1163532624": {
-        "shortname": "jacket",
-        "name": "Jacket",
-        "description": "A rugged jacket, will help keep you warm. High cold protection but incompatible with other chest attire."
-    },
-    "-48090175": {
-        "shortname": "jacket.snow",
-        "name": "Snow Jacket",
-        "description": "A thick, high visibility Jacket. It will help keep you warm in any climate."
-    },
-    "-1824943010": {
-        "shortname": "jackolantern.happy",
-        "name": "Jack O Lantern Happy",
-        "description": "A Lantern. Place it where you need light."
-    },
-    "-97459906": {
-        "shortname": "jumpsuit.suit",
-        "name": "Jumpsuit",
-        "description": "A Jumpsuit"
-    },
-    "-874908751": {
-        "shortname": "jumpsuit.waterwellnpc",
-        "name": "Waterwell NPC Jumpsuit",
-        "description": "A green jumpsuit and gasmask worn by the waterwell NPC"
-    },
-    "-484206264": {
-        "shortname": "keycard_blue",
-        "name": "Blue Keycard",
-        "description": "A keycard with medium level clearance."
-    },
-    "-1880870149": {
-        "shortname": "keycard_red",
-        "name": "Red Keycard",
-        "description": "A keycard with advanced clearance, grants access to top level areas"
-    },
-    "-194509282": {
-        "shortname": "knife.butcher",
-        "name": "Butcher Knife",
-        "description": "A sharp butcher knife. Extremely good at harvesting flesh from both dead or alive bodies."
-    },
-    "-2073432256": {
-        "shortname": "knife.skinning",
-        "name": "Skinning Knife",
-        "description": "A sharp skinning knife. Extremely good at harvesting flesh and can produce trophies that can be mounted on Hunting Trophies."
-    },
-    "-427072335": {
-        "shortname": "knightsarmour.helmet",
-        "name": "Knights armour helmet",
-        "description": "A medieval knights helmet. Made from scrap metal. Excellent craftmanship."
-    },
-    "-945708533": {
-        "shortname": "knightsarmour.skirt",
-        "name": "Knights armour skirt plates",
-        "description": "A well made set of knights plate that covers the hips and thighs. Made of scrap metal."
-    },
-    "-1770281406": {
-        "shortname": "krieg.chainsword",
-        "name": "Krieg chainsword",
-        "description": "A brutal tool of war, roaring to life with every swing."
-    },
-    "-420889602": {
-        "shortname": "krieg.shotgun",
-        "name": "Krieg Shotgun",
-        "description": "Heavy, reliable, and unforgiving. A weapon that never hesitates."
-    },
-    "-874650016": {
-        "shortname": "kriegbackpack",
-        "name": "Krieg Large Backpack",
-        "description": "Carry your essentials in a rugged military pack, built for endurance and practicality."
-    },
-    "-316250604": {
-        "shortname": "ladder.wooden.wall",
-        "name": "Wooden Ladder",
-        "description": "A ladder will help you climb walls in any base."
-    },
-    "-907422733": {
-        "shortname": "largebackpack",
-        "name": "Large Backpack",
-        "description": "A larger military backpack that can hold items inside it"
-    },
-    "-489848205": {
-        "shortname": "largecandles",
-        "name": "Large Candle Set",
-        "description": "Large Candles"
-    },
-    "-73195037": {
-        "shortname": "legacy bow",
-        "name": "Legacy Bow",
-        "description": "Hunting Bow, useful for short to medium range combat and hunting."
-    },
-    "-1310391395": {
-        "shortname": "legacyfurnace",
-        "name": "Legacy Furnace",
-        "description": "Legacy Furnace"
-    },
-    "-1294739579": {
-        "shortname": "lightupframe.medium",
-        "name": "Light-Up Frame Medium",
-        "description": "A medium Light-up frame"
-    },
-    "-389796733": {
-        "shortname": "lightupmirror.small",
-        "name": "Light-Up Mirror Small",
-        "description": "A small light-up mirror"
-    },
-    "-2069578888": {
-        "shortname": "lmg.m249",
-        "name": "M249",
-        "description": "High damage, high rate of fire, belt fed light machine gun."
-    },
-    "-850982208": {
-        "shortname": "lock.key",
-        "name": "Key Lock",
-        "description": "Place on a door to prevent unwelcome guests. You can create a key to share with your friends, don't let it fall in the wrong hands!"
-    },
-    "-110921842": {
-        "shortname": "locker",
-        "name": "Locker",
-        "description": "A locker for keeping your clothes and armor safe!"
-    },
-    "-2027988285": {
-        "shortname": "locomotive",
-        "name": "Locomotive",
-        "description": "A powerful locomotive."
-    },
-    "-1469578201": {
-        "shortname": "longsword",
-        "name": "Longsword",
-        "description": "A powerful 2-handed melee weapon with good range and high damage."
-    },
-    "-946369541": {
-        "shortname": "lowgradefuel",
-        "name": "Low Grade Fuel",
-        "description": "Low Grade Fuel, used to power light sources."
-    },
-    "-763071910": {
-        "shortname": "lumberjack hoodie",
-        "name": "Lumberjack Hoodie",
-        "description": "A lumberjack themed hoodie, earned by helping the Lumberjack. Offers the same protection as the standard hoodie."
-    },
-    "-399173933": {
-        "shortname": "lumberjack.hatchet",
-        "name": "Prototype Hatchet",
-        "description": "A prototype field hatchet, useful for gathering wood"
-    },
-    "-1961560162": {
-        "shortname": "lunar.firecrackers",
-        "name": "Firecracker String",
-        "description": "Happy Lunar New Year!"
-    },
-    "-2026042603": {
-        "shortname": "mace.baseballbat",
-        "name": "Baseball Bat",
-        "description": "A baseball bat wrapped in barbed wire"
-    },
-    "-1966748496": {
-        "shortname": "mace",
-        "name": "Mace",
-        "description": "A powerful 2-handed melee weapon, It's unique design makes it easier to hit your target when compared to other more traditional weapons."
-    },
-    "-1137865085": {
-        "shortname": "machete",
-        "name": "Machete",
-        "description": "A brutal weapon with good range."
-    },
-    "-586784898": {
-        "shortname": "mailbox",
-        "name": "Mail Box",
-        "description": "A Mailbox that accepts notes. Only you can access the mail due to a one way slit."
-    },
-    "-1035206446": {
-        "shortname": "mannequin",
-        "name": "Clothing Mannequin",
-        "description": "Displays a set of clothing, quickly remove items off your player onto the Mannequin. Goes by Manny."
-    },
-    "-2012470695": {
-        "shortname": "mask.balaclava",
-        "name": "Improvised Balaclava",
-        "description": "A makeshift balaclava. Cost effective protection from the cold, but unremarkable at preventing melee and projectile damage."
-    },
-    "-702051347": {
-        "shortname": "mask.bandana",
-        "name": "Bandana Mask",
-        "description": "A square of cloth which is tied around the face over the nose and mouth."
-    },
-    "-1184406448": {
-        "shortname": "maxhealthtea",
-        "name": "Basic Max Health Tea",
-        "description": "A basic health tea, provides hydration and temporarily boosts maximum health a small amount."
-    },
-    "-242084766": {
-        "shortname": "meat.pork.cooked",
-        "name": "Cooked Pork",
-        "description": "Cooked pork, Eating it will restore some health, hunger, and thirst."
-    },
-    "-170436364": {
-        "shortname": "snakemeat.cooked",
-        "name": "Cooked Snake Meat",
-        "description": "Delicious Snake Meat, Eating it will restore some health, hunger, and thirst."
-    },
-    "-2100458529": {
-        "shortname": "snakemeat",
-        "name": "Raw Snake Meat",
-        "description": "Raw Snake Meat. Eating it will damage your health, try cooking it first."
-    },
-    "-1616704051": {
-        "shortname": "snakemeat.spoiled",
-        "name": "Spoiled Snake Meat",
-        "description": "Spoiled Snake Meat. Consuming will damage your health."
-    },
-    "-395377963": {
-        "shortname": "wolfmeat.raw",
-        "name": "Raw Wolf Meat",
-        "description": "Raw Wolf Meat. Eating it will damage your health, try cooking it first."
-    },
-    "-194953424": {
-        "shortname": "metal.facemask",
-        "name": "Metal Facemask",
-        "description": "A protective facemask which provides the user with excellent head protection from all forms of attacks."
-    },
-    "-4031221": {
-        "shortname": "metal.ore",
-        "name": "Metal Ore",
-        "description": "A naturally occurring rock containing metal and metal compounds. You can extract this metal using a furnace."
-    },
-    "-1478855279": {
-        "shortname": "metal.plate.torso.icevest",
-        "name": "Ice Metal Chest Plate",
-        "description": "A metal plate covering your torso, provides excellent protection from all forms of attacks."
-    },
-    "-1021495308": {
-        "shortname": "metalspring",
-        "name": "Metal Spring",
-        "description": "A metal spring. Used to provide motion or resistance in objects."
-    },
-    "-1334255764": {
-        "shortname": "minicopter",
-        "name": "Minicopter",
-        "description": "Minicopter"
-    },
-    "-482348853": {
-        "shortname": "minicrossbow",
-        "name": "Mini Crossbow",
-        "description": "A very accurate ranged weapon with a rotating barrel."
-    },
-    "-1130709577": {
-        "shortname": "mining.pumpjack",
-        "name": "Pump Jack",
-        "description": "Extracts oil from the ground. Use a Survey Charge to determine the amount of oil available for extraction in any given area."
-    },
-    "-1449152644": {
-        "shortname": "mlrs",
-        "name": "MLRS",
-        "description": "M270 Multiple Launch Rocket System"
-    },
-    "-20045316": {
-        "shortname": "mobilephone",
-        "name": "Mobile Phone",
-        "description": "A mobile phone that lets you place calls from anywhere. Truly cutting edge Cobalt technology. Use [attack] to access the dialer."
-    },
-    "-1417478274": {
-        "shortname": "motorbike",
-        "name": "Motorbike",
-        "description": "A motorbike."
-    },
-    "-2047081330": {
-        "shortname": "movembermoustache",
-        "name": "Movember Moustache",
-        "description": "A magnificent moustache (it acts as a hairy bandana) - all proceeds go to Movember, a charity promoting men's health awareness,"
-    },
-    "-1123473824": {
-        "shortname": "multiplegrenadelauncher",
-        "name": "Multiple Grenade Launcher",
-        "description": "A 40MM six barrel, semi automatic grenade launcher"
-    },
-    "-1962971928": {
-        "shortname": "mushroom",
-        "name": "Mushroom",
-        "description": "A Mushroom found on the ground. Eating it provides a small boost to health, hunger, and thirst."
-    },
-    "-1785248332": {
-        "shortname": "pie.fish",
-        "name": "Fish Pie",
-        "description": "Delightful fish pie. Provides a boost to hunger, health and hydration. Increases base comfort level for a short time."
-    },
-    "-1488408786": {
-        "shortname": "pie.pumpkin",
-        "name": "Pumpkin Pie",
-        "description": "Spooky pumpkin pie, provides a boost to health, hunger and hydration. Increases maximum health for a short time."
-    },
-    "-963820355": {
-        "shortname": "pie.survivors",
-        "name": "Survivor's Pie",
-        "description": "It's people. Survivor's pie is made out of people. Provides a boost to health, hunger and hydration. Increases yield when harvesting corpses for a short time."
-    },
-    "-1039528932": {
-        "shortname": "smallwaterbottle",
-        "name": "Small Water Bottle",
-        "description": "A Small Water Bottle. Left click to drink, right click to fill from water sources, or to pour out."
-    },
-    "-119235651": {
-        "shortname": "waterjug",
-        "name": "Water Jug",
-        "description": "A large jerry can for all kinds of water. Holds up to 5000ml. Careful not to throw it all away!"
-    },
-    "-2107018088": {
-        "shortname": "fun.bass",
-        "name": "Shovel Bass",
-        "description": "Use this stringed together shovel to play some deep, deep tunes."
-    },
-    "-1530414568": {
-        "shortname": "fun.casetterecorder",
-        "name": "Cassette Recorder",
-        "description": "Insert a cassette and play the recorded audio with [attack], [attack2] to record new audio and [+reload] to throw."
-    },
-    "-1049881973": {
-        "shortname": "fun.cowbell",
-        "name": "Cowbell",
-        "description": "A road sign that's been repurposed to produce some beautiful, calming, percussion."
-    },
-    "-2040817543": {
-        "shortname": "fun.flute",
-        "name": "Pan Flute",
-        "description": "A set of repurposed PVC pipes that can be used to play a variety of melodies."
-    },
-    "-2124352573": {
-        "shortname": "fun.guitar",
-        "name": "Acoustic Guitar",
-        "description": "A classic acoustic guitar, built for jam sessions around campfires at night."
-    },
-    "-979951147": {
-        "shortname": "fun.jerrycanguitar",
-        "name": "Jerry Can Guitar",
-        "description": "Take advantage of the unique acoustics of the Jerry Can Guitar to play some rustic tunes."
-    },
-    "-1379036069": {
-        "shortname": "fun.tambourine",
-        "name": "Canbourine",
-        "description": "A selection of crumpled cans assembled into a ring to produce some great background percussion."
-    },
-    "-1999722522": {
-        "shortname": "furnace",
-        "name": "Furnace",
-        "description": "A Furnace. Use it to smelt mined ore."
-    },
-    "-1992717673": {
-        "shortname": "furnace.large",
-        "name": "Large Furnace",
-        "description": "Used to smelt large quantities of ore. Difficult to secure, must be placed on terrain."
-    },
-    "-629028935": {
-        "shortname": "fuse",
-        "name": "Electric Fuse",
-        "description": "An unreliable electric fuse. Will allow electrical passthrough for a period of time."
-    },
-    "-401905610": {
-        "shortname": "gates.external.high.adobe",
-        "name": "High External Adobe Gate",
-        "description": "A high stone gate, allowing access in and out of your compound."
-    },
-    "-1442339204": {
-        "shortname": "gates.external.high.legacy",
-        "name": "High External Legacy Gate",
-        "description": "A legacy themed wooden gate to keep the untamed wilderness away from your property, it's seen better days. Replaces the High External Wooden Wall."
-    },
-    "-691113464": {
-        "shortname": "gates.external.high.stone",
-        "name": "High External Stone Gate",
-        "description": "A high stone gate, allowing access in and out of your compound."
-    },
-    "-335089230": {
-        "shortname": "gates.external.high.wood",
-        "name": "High External Wooden Gate",
-        "description": "A high wooden gate, allowing access in and out of your compound."
-    },
-    "-1819763926": {
-        "shortname": "generator.wind.scrap",
-        "name": "Wind Turbine",
-        "description": "Converts kinetic energy harvested from the wind into electricity. Amount generated will vary depending on wind speed. Higher altitudes will yield stronger winds."
-    },
-    "-1043618880": {
-        "shortname": "ghostsheet",
-        "name": "Ghost Costume",
-        "description": "Definitely not a last minute costume idea."
-    },
-    "-695124222": {
-        "shortname": "giantcandycanedecor",
-        "name": "Giant Candy Decor",
-        "description": "Get into the holiday spirit with this decorative inflated giant candy cane"
-    },
-    "-558880549": {
-        "shortname": "gingerbreadsuit",
-        "name": "Gingerbread Suit",
-        "description": "A suit made of gingerbread, slightly crunchy."
-    },
-    "-690276911": {
-        "shortname": "gloweyes",
-        "name": "Glowing Eyes",
-        "description": "glowing eyes"
-    },
-    "-1899491405": {
-        "shortname": "glue",
-        "name": "Glue",
-        "description": "A strong adhesive."
-    },
-    "-996235148": {
-        "shortname": "goldframe.large",
-        "name": "Gold Frame large",
-        "description": "A large gold frame"
-    },
-    "-1901993050": {
-        "shortname": "goldframe.medium",
-        "name": "Gold Frame Medium",
-        "description": "A medium gold frame"
-    },
-    "-1836526520": {
-        "shortname": "goldframe.small",
-        "name": "Gold Frame Small",
-        "description": "A small gold frame"
-    },
-    "-1528767189": {
-        "shortname": "goldframe.standing",
-        "name": "Gold Frame Standing",
-        "description": "A standing gold frame"
-    },
-    "-1804515496": {
-        "shortname": "goldmirror.medium",
-        "name": "Gold Mirror Medium",
-        "description": "A medium gold mirror"
-    },
-    "-1444650226": {
-        "shortname": "goldmirror.small",
-        "name": "Gold Mirror Small",
-        "description": "A small gold mirror"
-    },
-    "-746030907": {
-        "shortname": "granolabar",
-        "name": "Granola Bar",
-        "description": "Granola Bar found as loot. Eating it provides a small boost to health, hunger."
-    },
-    "-455286320": {
-        "shortname": "grayidtag",
-        "name": "Gray ID Tag",
-        "description": "Gray ID Tag"
-    },
-    "-936921910": {
-        "shortname": "grenade.flashbang",
-        "name": "Flashbang",
-        "description": "A bright explosive device which blinds and disorients anyone near it upon detonation"
-    },
-    "-568419968": {
-        "shortname": "grub",
-        "name": "Grub",
-        "description": "A pale, fleshy insect that can be used for bait. Could also be eaten in desperate situations."
-    },
-    "-265876753": {
-        "shortname": "gunpowder",
-        "name": "Gun Powder",
-        "description": "Made from Sulfur and Charcoal, a key ingredient of anything that goes bang!"
-    },
-    "-246672609": {
-        "shortname": "gunrack.horizontal",
-        "name": "Horizontal Weapon Rack",
-        "description": "Artfully display your arsenal with a handcrafted wall-mounted weapon rack."
-    },
-    "-849373693": {
-        "shortname": "gunrack.single.2.horizontal",
-        "name": "Frontier Horseshoe Single Item Rack",
-        "description": "Artfully display your weapon with a handcrafted wall-mounted single weapon rack."
-    },
-    "-52398594": {
-        "shortname": "gunrack.single.3.horizontal",
-        "name": "Frontier Horns Single Item Rack",
-        "description": "Artfully display your weapon with a handcrafted wall-mounted single weapon rack."
-    },
-    "-96256997": {
-        "shortname": "gunrack_wide.horizontal",
-        "name": "Wide Weapon Rack",
-        "description": "Artfully display your arsenal with a handcrafted wall-mounted weapon rack."
-    },
-    "-1989600732": {
-        "shortname": "hab.armor",
-        "name": "Hot Air Balloon Armor",
-        "description": "Armor for the Hot Air Balloon"
-    },
-    "-1759188988": {
-        "shortname": "habrepair",
-        "name": "Hot Air Balloon",
-        "description": "A Hot Air Balloon."
-    },
-    "-1923843855": {
-        "shortname": "half.bamboo.shelves",
-        "name": "Half Height Bamboo Shelves",
-        "description": "Half height salvaged bamboo shelves for stacking"
-    },
-    "-888153050": {
-        "shortname": "halloween.candy",
-        "name": "Halloween Candy",
-        "description": "Some loose halloween candy Collect 10 to upgrade to a Small Loot Bag!"
-    },
-    "-1785231475": {
-        "shortname": "halloween.surgeonsuit",
-        "name": "Surgeon Scrubs",
-        "description": "A bloody surgeon outfit. Protects your entire body and provides good protection while giving off a creepy halloween vibe."
-    },
-    "-1506397857": {
-        "shortname": "hammer.salvaged",
-        "name": "Salvaged Hammer",
-        "description": "A Hammer made from a bunch of other crap."
-    },
-    "-839576748": {
-        "shortname": "handcuffs",
-        "name": "Handcuffs",
-        "description": "You're under arrest! Use on a surrendering or wounded player to keep them restrained. The wearer is blocked from using or holding items and can be pushed around."
-    },
-    "-23994173": {
-        "shortname": "hat.boonie",
-        "name": "Boonie Hat",
-        "description": "A boonie hat, offering minor protection from damage and cold for your head."
-    },
-    "-1022661119": {
-        "shortname": "hat.cap",
-        "name": "Baseball Cap",
-        "description": "Simple hat for your head. Offers basic protection from damage and the cold."
-    },
-    "-22883916": {
-        "shortname": "hat.dragonmask",
-        "name": "Dragon Mask",
-        "description": "A special dragon mask to celebrate Chinese New Year"
-    },
-    "-1539025626": {
-        "shortname": "hat.miner",
-        "name": "Miners Hat",
-        "description": "A leather cap with a flashlight attached. It uses Low Grade Fuel and can be activated from the inventory."
-    },
-    "-986782031": {
-        "shortname": "hat.rabbitmask",
-        "name": "Rabbit Mask",
-        "description": "A Beautifully crafted Rabbit mask to celebrate the 2023 Lunar New Year"
-    },
-    "-1314079879": {
-        "shortname": "hat.snakemask",
-        "name": "Snake mask",
-        "description": "A Beautifully crafted Snake mask to celebrate the 2025 Lunar New Year"
-    },
-    "-92315244": {
-        "shortname": "revolver.hc",
-        "name": "High Caliber Revolver",
-        "description": "High Caliber Revolver"
-    },
-    "-1478212975": {
-        "shortname": "hat.wolf",
-        "name": "Wolf Headdress",
-        "description": "A headdress made out of the scraped out head of a wolf."
-    },
-    "-1252059217": {
-        "shortname": "hatchet",
-        "name": "Hatchet",
-        "description": "A Hatchet, useful for chopping trees and dismembering corpses."
-    },
-    "-902423513": {
-        "shortname": "hazmat.krieg",
-        "name": "Krieg Hazmat",
-        "description": "A Krieg Hazmat Suit, standard issue for those who never retreat."
-    },
-    "-470439097": {
-        "shortname": "hazmatsuit.arcticsuit",
-        "name": "Arctic Suit",
-        "description": "An arctic variant of the hazmat suit which trades radiation for cold protection."
-    },
-    "-797592358": {
-        "shortname": "hazmatsuit.diver",
-        "name": "Abyss Pack",
-        "description": "A damaged deep-water survival suit was found in the abyss. Although it may no longer serve its original purpose, it functions reliably as a Hazmat suit. Owning this suit also grants access to the Abyss Pickaxe, Abyss Hatchet, Abyss Torch, and Abyss AR."
-    },
-    "-105415879": {
-        "shortname": "hazmatsuit.frontier",
-        "name": "Frontier Suit",
-        "description": "A Frontier suit"
-    },
-    "-560304835": {
-        "shortname": "hazmatsuit.spacesuit",
-        "name": "Space Suit",
-        "description": "A spacesuit built for harsh conditions."
-    },
-    "-253079493": {
-        "shortname": "hazmatsuit_scientist",
-        "name": "Scientist Suit",
-        "description": "A hazmat suit made from radiation resistant rubber."
-    },
-    "-1958316066": {
-        "shortname": "hazmatsuit_scientist_peacekeeper",
-        "name": "Scientist Suit",
-        "description": "A hazmat suit made from radiation resistant rubber."
-    },
-    "-1696379844": {
-        "shortname": "hazmatyoutooz",
-        "name": "Hazmat Youtooz",
-        "description": "Hazmat Youtooz"
-    },
-    "-2123125470": {
-        "shortname": "healingtea.advanced",
-        "name": "Advanced Healing Tea",
-        "description": "An advanced healing tea, provides hydration and heals you a moderate amount over time."
-    },
-    "-929092070": {
-        "shortname": "healingtea",
-        "name": "Basic Healing Tea",
-        "description": "A basic healing tea, provides hydration and heals you a small amount over time."
-    },
-    "-1677315902": {
-        "shortname": "healingtea.pure",
-        "name": "Pure Healing Tea",
-        "description": "A pure healing tea, provides hydration and heals you a large amount over time."
-    },
-    "-1102429027": {
-        "shortname": "heavy.plate.jacket",
-        "name": "Heavy Plate Jacket",
-        "description": "Offers superior protection at the cost of aiming down sights and reduced movement speed."
-    },
-    "-1778159885": {
-        "shortname": "heavy.plate.pants",
-        "name": "Heavy Plate Pants",
-        "description": "Offers superior protection at the cost of reduced movement speed."
-    },
-    "-722629980": {
-        "shortname": "heavyscientistyoutooz",
-        "name": "Heavy Scientist Youtooz",
-        "description": "Heavy Scientist Youtooz"
-    },
-    "-1214542497": {
-        "shortname": "hmlmg",
-        "name": "HMLMG",
-        "description": "A hand made belt-fed light machine gun with high damage, high rate of fire, low accuracy during short bursts."
-    },
-    "-1442559428": {
-        "shortname": "hobobarrel",
-        "name": "Hobo Barrel",
-        "description": "A vagabond staple. Use this repurposed oil barrel to stay warm."
-    },
-    "-218009552": {
-        "shortname": "homingmissile.launcher",
-        "name": "Homing Missile Launcher",
-        "description": "An active-guidance homing missile launcher. Once launched, the target must be tracked by the launcher until impact. Can be distracted by flares."
-    },
-    "-1513203236": {
-        "shortname": "honeycomb",
-        "name": "Honeycomb",
-        "description": "Building blocks of a hive, taken from a natural beehive. Can be cooked in a furnace to guarantee honey, or extracted for honey and a small chance of a nucleus."
     },
     "-1323101799": {
         "shortname": "horse.saddle.double",
@@ -6283,6 +5118,11 @@
         "shortname": "rustige_egg_g",
         "name": "Rustigé Egg - Cerulean",
         "description": "A beautiful hand crafted cerulean and gold egg, with a miniature cargo ship scene contained inside."
+    },
+    "-173268138": {
+        "shortname": "rustige_egg_h",
+        "name": "Rustigé Egg - Amethyst",
+        "description": "A beautiful hand crafted amethyst and gold egg, with a miniature excavator scene contained inside."
     },
     "-2110553371": {
         "shortname": "salvaged.bamboo.shelves",
@@ -7643,6 +6483,36 @@
         "shortname": "woodtea.pure",
         "name": "Pure Wood Tea",
         "description": "A pure wood tea, temporarily increases the yield from cutting trees a large amount."
+    },
+    "-770390391": {
+        "shortname": "workbench.upgrade.comfort",
+        "name": "Comfort Workbench Upgrade",
+        "description": "Provides a 100% comfort zone around the workbench for those long crafting sessions."
+    },
+    "-1953279770": {
+        "shortname": "workbench.upgrade.defensive",
+        "name": "Defensive Workbench Upgrade",
+        "description": "Armor or clothing compatible with insert slots will roll an additional slot when crafted using this upgrade."
+    },
+    "-180862419": {
+        "shortname": "workbench.upgrade.prototype",
+        "name": "Prototype Workbench Upgrade",
+        "description": "Allows unlocking any tech tree item regardless of progression. Cost is doubled and there is a 25% chance of failure that still consumes resources."
+    },
+    "-286541059": {
+        "shortname": "workbench.upgrade.recyclebin",
+        "name": "Recycle Bin Workbench Upgrade",
+        "description": "Crafting at a workbench with this upgrade has a chance to refund up to 10% of the ingredient costs back to you in raw material form."
+    },
+    "-160105346": {
+        "shortname": "workbench.upgrade.salvage",
+        "name": "Salvage Workbench Upgrade",
+        "description": "Reduces the scrap cost of all tech tree unlocks at this bench by 20%."
+    },
+    "-1536343135": {
+        "shortname": "workbench.upgrade.surplus",
+        "name": "Surplus Workbench Upgrade",
+        "description": "20% chance to produce a random surplus part (1-8) when crafting. Surplus parts are used in special alternate recipes."
     },
     "-41896755": {
         "shortname": "workbench2",

@@ -1,6 +1,8 @@
 /*
     Copyright (C) 2022 Alexander Emanuelsson (alexemanuelol)
 
+    This file was modified by Faithix on 2026-04-01.
+
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
     the Free Software Foundation, either version 3 of the License, or
@@ -28,13 +30,13 @@ const Fs = require('fs');
 
 var items = {};
 
-/* Iterate each file in current directory. */
-Fs.readdirSync('.').forEach(file => {
+/* Iterate each file in data/items directory. */
+Fs.readdirSync('../data/items').forEach(file => {
     /* Check if file is item meta file. */
     if (file.endsWith('.json')) {
 
         /* Read item meta. */
-        var item = JSON.parse(Fs.readFileSync(file));
+        var item = JSON.parse(Fs.readFileSync('../data/items/' + file));
 
         /* Push item meta we want to keep. */
         items[item.itemid] = {
